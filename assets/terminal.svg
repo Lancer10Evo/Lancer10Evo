@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="100%">
+  <defs>
+    
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000000" opacity="0.22" />
+    </pattern>
+
+    
+    <radialGradient id="termGlow" cx="50%" cy="65%" r="60%">
+      <stop offset="0%" stop-color="#00d4ff" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#080c12" stop-opacity="0" />
+    </radialGradient>
+
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 14px; }
+    .title { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; fill: #8b949e; }
+    .blink { animation: blink 1s step-end infinite; }
+    .pulse { animation: pulse 2s ease-in-out infinite; }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
+  </style>
+
+  
+  <rect x="2" y="2" width="896" height="416" rx="10" fill="#080c12" stroke="#183852" stroke-width="1.5" />
+  <rect x="2" y="2" width="896" height="416" rx="10" fill="url(#termGlow)" />
+
+  
+  <path d="M 12 2 H 888 Q 898 2 898 12 V 38 H 2 V 12 Q 2 2 12 2 Z" fill="#0d1520" />
+  <line x1="2" y1="38" x2="898" y2="38" stroke="#00d4ff" stroke-opacity="0.35" stroke-width="1" />
+
+  
+  <circle cx="26" cy="20" r="6" fill="#ff3e6c" />
+  <circle cx="46" cy="20" r="6" fill="#ffbd2e" />
+  <circle cx="66" cy="20" r="6" fill="#00ff88" />
+
+  
+  <text x="450" y="24" class="title" text-anchor="middle">kinet1c@kinetic-project: ~ (zsh)</text>
+  <text x="876" y="24" class="title" fill="#00d4ff" text-anchor="end" opacity="0.8">KALI LINUX</text>
+
+  
+  <text x="28" y="72" class="mono">
+    <tspan fill="#00ff88">┌──(</tspan><tspan fill="#00d4ff" font-weight="700">kinet1c@kinetic</tspan><tspan fill="#00ff88">)-[</tspan><tspan fill="#f0f6fc" font-weight="700">~</tspan><tspan fill="#00ff88">]</tspan>
+  </text>
+  <text x="28" y="92" class="mono">
+    <tspan fill="#00ff88">└─# </tspan><tspan fill="#f0f6fc" font-weight="700">whoami</tspan>
+  </text>
+  <text x="48" y="116" class="mono">
+    <tspan fill="#00d4ff" font-weight="700">KINET1C</tspan><tspan fill="#e6edf3"> — Высшее Руководство KINETIC PROJECT</tspan>
+  </text>
+  <text x="48" y="136" class="mono" fill="#8b949e">Лучший игровой сервер в SCP: Secret Laboratory</text>
+
+  
+  <text x="28" y="168" class="mono">
+    <tspan fill="#00ff88">┌──(</tspan><tspan fill="#00d4ff" font-weight="700">kinet1c@kinetic</tspan><tspan fill="#00ff88">)-[</tspan><tspan fill="#f0f6fc" font-weight="700">~</tspan><tspan fill="#00ff88">]</tspan>
+  </text>
+  <text x="28" y="188" class="mono">
+    <tspan fill="#00ff88">└─# </tspan><tspan fill="#f0f6fc" font-weight="700">ls ./directions</tspan>
+  </text>
+
+  <text x="48" y="212" class="mono" fill="#00d4ff" font-weight="700">&gt; SCP:SL Server</text>
+  <text x="236" y="212" class="mono" fill="#8b949e">KINETIC PROJECT · топовый геймплей и стабильность</text>
+
+  <text x="48" y="234" class="mono" fill="#00d4ff" font-weight="700">&gt; Leadership</text>
+  <text x="236" y="234" class="mono" fill="#8b949e">Высшее Руководство · контроль состава и качества</text>
+
+  <text x="48" y="256" class="mono" fill="#00d4ff" font-weight="700">&gt; Plugins &amp; Dev</text>
+  <text x="236" y="256" class="mono" fill="#8b949e">EXILED / LabAPI · кастомные механики и баланс</text>
+
+  <text x="48" y="278" class="mono" fill="#00d4ff" font-weight="700">&gt; Community</text>
+  <text x="236" y="278" class="mono" fill="#8b949e">Discord · ивенты · поддержка игроков 24/7</text>
+
+  
+  <text x="28" y="310" class="mono">
+    <tspan fill="#00ff88">┌──(</tspan><tspan fill="#00d4ff" font-weight="700">kinet1c@kinetic</tspan><tspan fill="#00ff88">)-[</tspan><tspan fill="#f0f6fc" font-weight="700">~</tspan><tspan fill="#00ff88">]</tspan>
+  </text>
+  <text x="28" y="330" class="mono">
+    <tspan fill="#00ff88">└─# </tspan><tspan fill="#f0f6fc" font-weight="700">./kinetic-ctl --status</tspan>
+  </text>
+  <text x="48" y="356" class="mono">
+    <tspan fill="#8b949e">[</tspan><tspan fill="#00d4ff" font-weight="700" filter="url(#glow)">############################</tspan><tspan fill="#8b949e">] </tspan><tspan fill="#f0f6fc" font-weight="700">100%  </tspan><tspan fill="#00ff88" font-weight="700" class="pulse">[ OK ] CLUSTER ONLINE</tspan>
+  </text>
+
+  
+  <text x="28" y="390" class="mono">
+    <tspan fill="#00ff88">└─# </tspan><tspan fill="#00d4ff" class="blink">█</tspan>
+  </text>
+
+  
+  <rect x="2" y="38" width="896" height="380" rx="8" fill="url(#scanlines)" pointer-events="none" />
+</svg>
